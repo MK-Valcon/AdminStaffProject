@@ -1,0 +1,10 @@
+
+Function                    Time Complexity    Space Complexity
+
+AdminStaff()                 O(1)               O(1)
+GenerateMap()                O(1)               O(1)
+DistributeReport()           O(1)               O(1)
+GetGeneratedMapsCount()      O(1)               O(1)
+GetGeneratedReportsCount()   O(1)               O(1)
+ClearAllData()               O(n)               O(1)
+

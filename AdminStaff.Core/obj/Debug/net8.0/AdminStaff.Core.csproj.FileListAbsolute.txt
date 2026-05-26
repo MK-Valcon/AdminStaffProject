@@ -1,0 +1,11 @@
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\bin\Debug\net8.0\AdminStaff.Core.deps.json
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\bin\Debug\net8.0\AdminStaff.Core.dll
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\bin\Debug\net8.0\AdminStaff.Core.pdb
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\AdminStaff.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\AdminStaff.Core.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\AdminStaff.Core.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\AdminStaff.Core.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\AdminStaff.Core.dll
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\refint\AdminStaff.Core.dll
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\AdminStaff.Core.pdb
+C:\Users\ASUS\Desktop\AdminStaffProject\AdminStaff.Core\obj\Debug\net8.0\ref\AdminStaff.Core.dll
